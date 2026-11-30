@@ -15,7 +15,6 @@ window.PROFILE = {
   "tagline": "I teach and mentor the next generation of cybersecurity professionals while managing Governance, Risk, and Compliance (GRC) initiatives, including security awareness programs, Data Loss Prevention (DLP) monitoring, and third-party vendor risk assessments.",
   "links": {
     "email": "tonyaevansjr@gmail.com",
-    "github": "",
     "linkedin": "https://www.linkedin.com/in/tonyaevansjr/"
   },
   "aboutHeadline": "",
